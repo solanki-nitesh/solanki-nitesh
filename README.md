@@ -1,38 +1,72 @@
-### Hi there, I'm [Nitesh!](https://solanki-nitesh.github.io) 👋
+# Hi there 👋, I'm Nitesh Solanki
 
+## Senior Full Stack Software Engineer | React.js • Node.js • TypeScript • AWS
 
-Hi, I'm Nitesh Solanki, a passionate self-taught full stack developer from Gujarat, India.
+I'm a passionate Full Stack Software Engineer from Gujarat, India, with 7+ years of experience building scalable web, cloud, and Industrial IoT applications. I enjoy designing robust software architectures, solving complex engineering challenges, and building products that create real business impact.
 
-- 🔭 I’m currently working as Full stack developer. 😉
-- 🌱 Doing what I love 🤣
-- 👯 I’m looking to collaborate on open source projects 🤝
-- 💬 Ask me about anything [here](https://github.com/solanki-nitesh/solanki-nitesh/issues)
-- 📫 How to reach me: Ping me on [whats-app] or say 👋  on Email at [Nitesh Solanki](mailto:solankiniteshs77@gmail.com)
+### 🚀 About Me
 
-### 📊 GitHub Stats:
-![Nitesh Solanki's github stats](https://github-readme-stats.vercel.app/api?username=solanki-nitesh&show_icons=true&theme=dracula&count_private=true&include_all_commits=true&hide=contribs,issues,stars)
+- 💼 Senior Full Stack Software Engineer with experience across the entire software development lifecycle.
+- 🌐 Building scalable web applications using React.js, Node.js, TypeScript, and AWS.
+- ☁️ Experienced in Cloud Architecture, Microservices, DevOps, and CI/CD.
+- 🏭 Passionate about Industrial IoT, cloud-native applications, and enterprise software.
+- 🤝 Open to collaborating on open-source projects and innovative engineering solutions.
+- 🌱 Continuously learning System Design, Distributed Systems, AI, and Cloud Technologies.
+- 💡 I enjoy mentoring engineers and sharing technical knowledge with the developer community.
 
-### Connect with me :smiley:
+---
 
-[<img align="left" alt="Nitesh Solanki | Linkdin" width="21px" src="https://firebasestorage.googleapis.com/v0/b/github--images.appspot.com/o/Github%20images%2Flinkedin.svg?alt=media&token=0e662ab8-db11-475a-9c43-18d89bcdfde0" />][linkedin]
-[<img align="left" alt="Nitesh Solanki | Twitter" width="21px" src="https://firebasestorage.googleapis.com/v0/b/github--images.appspot.com/o/Github%20images%2Ftwitter.svg?alt=media&token=0e4ffc45-d873-47ee-b08c-9b98b4fe66cf" />][Twitter]
-[<img align="left" alt="Nitesh Solanki | GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />][github]
-[<img align="left" alt="Nitesh Solanki | website" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-<br />
+## 🛠 Tech Stack
 
-### Languages and Tools:
-<img align="left" alt="JavaScript" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Git" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="60px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="Node.js" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="Visual Studio Code" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="AWS" width="60px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" />
+### Frontend
+- React.js
+- TypeScript
+- JavaScript
+- Redux
 
-<br />
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+- Socket.IO
+- Sails.js
 
-[website]: https://solanki-nitesh.github.io/
-[linkedin]: https://www.linkedin.com/in/nitesh-solanki
-[Twitter]: https://twitter.com/solankiniteshs
-[github]: https://github.com/solanki-nitesh
+### Cloud & DevOps
+- AWS (Lambda, EC2, S3, CloudFront, IAM, DynamoDB, CloudWatch)
+- Docker
+- Kubernetes
+- GitHub Actions
+- GitLab CI/CD
+- Jenkins
+
+### Databases
+- MongoDB
+- MySQL
+- Redis
+- DynamoDB
+- InfluxDB
+
+### Architecture
+- Microservices
+- System Design
+- Event-Driven Architecture
+- Industrial IoT
+
+---
+
+## 📈 GitHub Stats
+
+<!-- GitHub Stats Cards -->
+
+---
+
+## 🌐 Connect with Me
+
+- 🌍 Portfolio: **https://niteshsolanki.com**
+- 💼 LinkedIn: **https://linkedin.com/in/niteshsolanki**
+- 💻 GitHub: **https://github.com/solanki-nitesh**
+- 📧 Email: **solankiniteshs77@gmail.com**
+
+---
+
+> *"Building scalable software, solving real-world problems, and continuously learning."* 🚀
